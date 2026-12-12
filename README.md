@@ -6,6 +6,6 @@ Week10-11 draw.io: https://github.com/joser3500/CIT140-Portfolio/blob/21e79fa15f
 
 Week10-11 Design Review html: https://github.com/joser3500/CIT140-Portfolio/blob/d1dce1e4e2b23cc6161f50b52dc2e98c49edb1d9/Week10-11/Artifact/Romero_Jose_CIT140_Design_Review%20(2).html 
 
-Week10-11 pdf:
+Week10-11 Design Review pdf: https://github.com/joser3500/CIT140-Portfolio/blob/5710693d01e8651269a2f5f638d39d8467d8cdd6/Week10-11/Artifact/Romero_Jose_Design_Review.pdf.pdf
 
 Week10-11 mission receipt:
