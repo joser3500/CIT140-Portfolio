@@ -3,7 +3,9 @@
 This repository contains my CIT 140 portfolio
 
 First Trial Plan pdf : https://github.com/joser3500/CIT140-Portfolio/blob/37d1747c83af312c2333664fa1afcae55c17857c/CIT140_First_Trial_Plan/Romero_Jose_First%20Trial%20Plan%20%C2%B7%20150%20points.pdf 
-First Trial Plan .docx :  
+
+First Trial Plan .docx : https://github.com/joser3500/CIT140-Portfolio/blob/bf2b06357ee1fd1faeb9401f5f28b18cf0baf0f7/CIT140_First_Trial_Plan/Romero_Jose_first-trial-plan.docx  
+
 
 Week10-11 draw.io: https://github.com/joser3500/CIT140-Portfolio/blob/21e79fa15f51d5eed825cb64c2a7fedc77557251/Week10-11/Artifact/Romero_Jose_CIT140-Week10-11.drawio  
 
